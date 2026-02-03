@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Boolean Search</h1>
+    
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="e.g., apple AND orange OR banana" autofocus>
+      <button id="searchBtn">Search</button>
+    </div>
+    
+    <div class="options">
+      <label>
+        <input type="checkbox" id="caseSensitive">
+        Case sensitive
+      </label>
+    </div>
+    
+    <div id="results" class="results hidden">
+      <span id="matchCount">0 matches</span>
+      <div class="nav-buttons">
+        <button id="prevBtn" title="Previous match">▲</button>
+        <button id="nextBtn" title="Next match">▼</button>
+      </div>
+      <button id="clearBtn">Clear</button>
+    </div>
+    
+    <div class="help">
+      <details>
+        <summary>Syntax Help</summary>
+        <ul>
+          <li><code>A AND B</code> — both terms must exist</li>
+          <li><code>A OR B</code> — either term must exist</li>
+          <li><code>(A OR B) AND C</code> — grouping supported</li>
+          <li><code>"exact phrase"</code> — match exact phrase</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
